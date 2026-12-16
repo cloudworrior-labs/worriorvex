@@ -6,6 +6,9 @@
 
   <ItemGroup>
     <PackageReference Include="Microsoft.AspNetCore.Components.Web" Version="10.0.2" />
+    <!-- Transitive at 10.0.2, which GHSA-rqwp-67g9-2w53 (15 December 2026) makes fail the NuGet audit. Fixed in
+         10.0.16. Drop once the dependency carries it. -->
+    <PackageReference Include="Microsoft.Extensions.Validation" Version="10.0.16" />
     <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.12" />
   </ItemGroup>
 
