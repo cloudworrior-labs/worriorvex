@@ -28,7 +28,8 @@ jobs:
 
   browser-tests:
     name: Browser tests (Playwright)
-    runs-on: ubuntu-latest
+    # The pinned Playwright has no Chromium build for the 26.04 image that ubuntu-latest now points at.
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-dotnet@v4
